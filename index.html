@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Team | Digital Creators</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">NEXUS<span>.</span></div>
+        <button id="themeBtn">☀️</button>
+    </nav>
+
+    <header class="hero">
+        <div class="tag">✦ THE PEOPLE BEHIND THE CODE</div>
+        <h1>Meet Our <span>Creative Team</span></h1>
+        <p>Three minds. Three talents. One vision to build something extraordinary.</p>
+        <div class="line"></div>
+    </header>
+
+    <main class="team-container">
+
+        <article class="team-card blue">
+            <div class="card-top">
+                <span class="number">01</span>
+                <span class="status">● ONLINE</span>
+            </div>
+
+            <div class="avatar avatar-blue">
+                <span>SW</span>
+            </div>
+
+            <h2>@ShadowWeb</h2>
+            <h3>Frontend Developer</h3>
+
+            <p class="description">
+                Turning creative ideas into beautiful, interactive digital experiences.
+            </p>
+
+            <div class="skills">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+            <button class="profile-btn"
+                data-name="@ShadowWeb"
+                data-role="Frontend Developer"
+                data-info="A creative developer focused on responsive websites, smooth animations and interactive user interfaces.">
+                Explore Profile ↗
+            </button>
+        </article>
+
+        <article class="team-card purple">
+            <div class="card-top">
+                <span class="number">02</span>
+                <span class="status">● ONLINE</span>
+            </div>
+
+            <div class="avatar avatar-purple">
+                <span>CT</span>
+            </div>
+
+            <h2>@CyberTitan</h2>
+            <h3>Backend Developer</h3>
+
+            <p class="description">
+                Building powerful systems that make technology work behind the scenes.
+            </p>
+
+            <div class="skills">
+                <span>Python</span>
+                <span>Node.js</span>
+                <span>MongoDB</span>
+            </div>
+
+            <button class="profile-btn"
+                data-name="@CyberTitan"
+                data-role="Backend Developer"
+                data-info="A problem solver focused on backend architecture, application logic, APIs and database systems.">
+                Explore Profile ↗
+            </button>
+        </article>
+
+        <article class="team-card pink">
+            <div class="card-top">
+                <span class="number">03</span>
+                <span class="status">● ONLINE</span>
+            </div>
+
+            <div class="avatar avatar-pink">
+                <span>NB</span>
+            </div>
+
+            <h2>@NovaByte</h2>
+            <h3>UI/UX Designer</h3>
+
+            <p class="description">
+                Transforming imagination into clean and memorable user experiences.
+            </p>
+
+            <div class="skills">
+                <span>Figma</span>
+                <span>UI Design</span>
+                <span>Creativity</span>
+            </div>
+
+            <button class="profile-btn"
+                data-name="@NovaByte"
+                data-role="UI/UX Designer"
+                data-info="A creative designer focused on visual storytelling, user-friendly layouts and modern interface design.">
+                Explore Profile ↗
+            </button>
+        </article>
+
+    </main>
+
+    <section class="bottom-section">
+        <h2>Different Skills. <span>One Mission.</span></h2>
+        <p>We imagine, create and build the future together.</p>
+    </section>
+
+    <footer>
+        <p>© 2026 NEXUS TEAM</p>
+        <p>Designed with passion & code.</p>
+    </footer>
+
+    <div class="modal" id="profileModal">
+        <div class="modal-content">
+            <button id="closeModal">×</button>
+            <div class="modal-icon">✦</div>
+            <h2 id="modalName"></h2>
+            <h3 id="modalRole"></h3>
+            <p id="modalInfo"></p>
+            <button class="close-btn" id="doneBtn">Got it</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
